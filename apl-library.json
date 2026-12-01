@@ -1,0 +1,20 @@
+{
+  "name": "azure_core",
+  "package": "azure-core",
+  "version": "1.0.0",
+  "title": "مكتبة azure_core — أساسيات Azure للغة APL",
+  "description": "أساسيات Azure. كلمات عربية للغة APL تلف حزمة azure.core.",
+  "entry": "azure_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "azure-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "azure_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-azure_core"
+}
